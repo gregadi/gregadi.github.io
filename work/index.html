@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Projects by Gregory Adiprawira — Dishcovery, ReChord, VibeVault, Build Your Own World, NGordNet.">
+<title>Work | Gregory Adiprawira</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="../">Gregory Adiprawira</a>
+  <nav>
+    <a href="../#about">About</a>
+    <a href="../#experience">Experience</a>
+    <a class="keep" href="../#contact">Contact</a>
+    <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">Dark</button>
+  </nav>
+</header>
+
+<section style="padding-bottom:0" data-reveal>
+  <span class="mono eyebrow fade" style="margin-top:40px">Five projects</span>
+  <div class="hero-type" style="padding-bottom:0">
+    <span class="mask"><h1 style="font-size:clamp(38px,8vw,110px)">Work</h1></span>
+  </div>
+  <p class="note fade d2">
+    Course projects, side builds, and one database schema I enjoyed far more than expected.
+    Code for all of these lives on <a href="https://github.com/gregadi" target="_blank" rel="noopener"><strong>GitHub</strong></a>.
+  </p>
+</section>
+
+<!-- ============ 01 MARU DASHBOARD ============ -->
+<article class="case" id="maru" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">01</span>
+    <div>
+      <span class="mask"><h2>Maru Dashboard</h2></span>
+      <p class="lede fade d1">
+        The operations dashboard behind a growing matcha café, now covering three outlets.
+        Every hour it pulls sales from the café's point-of-sale system, so owners can watch
+        the day's numbers come in live against targets instead of waiting for end-of-day
+        reports. Built with a development partner as a monorepo, so the dashboard, the admin
+        tools and the background jobs share one database schema.
+      </p>
+      <div class="stack fade d2">
+        <span>Monorepo</span><span>Next.js</span><span>React</span><span>TypeScript</span>
+        <span>Prisma</span><span>SQLite</span><span>Playwright</span><span>PM2</span>
+      </div>
+      <ul class="fade d3">
+        <li><strong>Live sales tracking.</strong> Hourly charts compare today against yesterday,
+            last week and the day's target, with breakdowns by channel, product and payment
+            method.</li>
+        <li><strong>Two brands, one outlet.</strong> One location is shared with a partner bakery
+            under a single POS account, so the dashboard splits revenue, buyers and targets by
+            brand. Each brand's team sees only its own numbers.</li>
+        <li><strong>Settlement checks.</strong> Cashiers upload their shift receipts. The system
+            reads the card-machine slips, checks them against the POS totals for each payment
+            method, and sends the owners a WhatsApp message about any gaps.</li>
+        <li><strong>Staff tools.</strong> Employees register their own accounts and fill in
+            feedback forms for colleagues, the team leader and the company. Access depends on
+            each person's outlet and role.</li>
+        <li><strong>Deployed and running.</strong> Background jobs and PM2-managed apps on a
+            Windows server, with the live dashboard viewable anywhere.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/maru_1.jpg" alt="Maru dashboard overview">
+      <figcaption class="mono">Daily overview</figcaption></figure>
+    <figure><img src="../images/maru_2.jpg" alt="Maru summary view">
+      <figcaption class="mono">Summary</figcaption></figure>
+    <figure><img src="../images/maru_3.jpg" alt="Maru live tracking view">
+      <figcaption class="mono">Live Tracking</figcaption></figure>
+    <figure><img src="../images/maru_4.jpg" alt="Maru products view">
+      <figcaption class="mono">Products</figcaption></figure>
+  </div>
+  <p class="mono fade d3" style="margin-top:14px">Screenshots use sample data made for this portfolio. They don't show the café's real figures.</p>
+</article>
+
+<!-- ============ 02 BHUMIDANA WEBSITE ============ -->
+<article class="case" id="bhumidana" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">02</span>
+    <div>
+      <span class="mask"><h2>Bhumidana Website</h2></span>
+      <p class="lede fade d1">
+        The company website of PT Bhumidana Indonesia, a calcium carbonate producer that has
+        been operating since 2005. A site with a fast, hand-built static site in Indonesian,
+        English and Chinese, made to win industrial buyers in Indonesia and abroad. Visitors
+        can browse 11 product grades by industry, check certifications, and reach the sales
+        team by email or WhatsApp in a few clicks.
+      </p>
+      <p class="mono fade d1" style="margin-top:10px">Live at <a href="https://bhumidana.com" target="_blank" rel="noopener"><strong>bhumidana.com</strong></a> ↗</p>
+      <div class="stack fade d2">
+        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span>
+        <span>Python</span><span>Apache</span><span>Plesk</span><span>Playwright</span>
+      </div>
+      <ul class="fade d3">
+        <li><strong>Three languages, one codebase.</strong> A small translation layer swaps every
+            heading, label and form hint between Indonesian, English and Chinese without
+            reloading the page, and remembers each visitor's choice.</li>
+        <li><strong>Products by application.</strong> The 11 grades are organised by industry
+            through tabs, so a buyer from paints, plastics or construction sees the right grades
+            without reading spec sheets.</li>
+        <li><strong>Certificates you can open.</strong> Halal, ISO 9001 and TKDN certificates each
+            have a card that opens the actual document, with TKDN values broken down by
+            packaging type.</li>
+        <li><strong>Two ways to get in touch.</strong> A contact form emails the sales team through
+            a small PHP script with spam protection and rate limiting. A two-step WhatsApp form
+            collects the buyer's details and opens a chat with the message already written.</li>
+        <li><strong>Scroll storytelling.</strong> On the home page, a video plays frame by frame as
+            you scroll, following the limestone from quarry to finished product, alongside a
+            swipeable photo slider of the factory.</li>
+        <li><strong>Built to load fast.</strong> Shared header and footer kept in sync by a Python
+            script, clean URLs without .html, photos compressed by 58%, a mobile layout down to
+            foldables, and DKIM-signed email so enquiries don't land in spam.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/bhumidana_1.jpg" alt="Bhumidana website home page">
+      <figcaption class="mono">Home</figcaption></figure>
+    <figure><img src="../images/bhumidana_2.jpg" alt="Bhumidana products by application">
+      <figcaption class="mono">Products</figcaption></figure>
+    <figure><img src="../images/bhumidana_3.jpg" alt="Bhumidana certificates">
+      <figcaption class="mono">Certificates</figcaption></figure>
+    <figure><img src="../images/bhumidana_4.jpg" alt="Bhumidana contact options">
+      <figcaption class="mono">Contact</figcaption></figure>
+  </div>
+</article>
+
+<!-- ============ 03 DISHCOVERY ============ -->
+<article class="case" id="dishcovery" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">03</span>
+    <div>
+      <span class="mask"><h2>Dishcovery</h2></span>
+      <p class="lede fade d1">
+        A full-stack recipe app built around three ways of being hungry: you know what you
+        want, you know roughly where you want it to be from, or you have no idea at all.
+        Search by keyword, browse by country, or hit Surprise Me.
+      </p>
+      <div class="stack fade d2">
+        <span>React</span><span>TypeScript</span><span>Node · Express</span>
+        <span>MongoDB</span><span>Tailwind</span>
+      </div>
+      <ul class="fade d3">
+        <li><strong>Search Recipes</strong> — keyword lookup returning ingredients and instructions.</li>
+        <li><strong>Flavor Trip</strong> — pick a country, get its meals and recipes.</li>
+        <li><strong>Surprise Me</strong> — one random meal, no decisions required.</li>
+        <li>Responsive across desktop and mobile.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/Dishcovery-search.png" alt="Dishcovery search page">
+      <figcaption class="mono">Keyword search</figcaption></figure>
+    <figure><img src="../images/Dishcovery-country.png" alt="Dishcovery country page">
+      <figcaption class="mono">Flavor trip</figcaption></figure>
+    <figure><img src="../images/Dishcovery-random.png" alt="Dishcovery random meal page">
+      <figcaption class="mono">Surprise me</figcaption></figure>
+  </div>
+</article>
+
+<!-- ============ 04 RECHORD ============ -->
+<article class="case" id="rechord" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">04</span>
+    <div>
+      <span class="mask"><h2>ReChord</h2></span>
+      <p class="lede fade d1">
+        A music review platform that pulls from three APIs at once — rate albums, songs,
+        and artists, read the week’s releases, and follow other listeners. The hard part
+        was reconciling metadata that Spotify, Last.fm, and News API each describe differently.
+      </p>
+      <div class="stack fade d2">
+        <span>React</span><span>Tailwind</span><span>Express</span>
+        <span>Firebase</span><span>Spotify API</span><span>Last.fm</span><span>News API</span>
+      </div>
+      <ul class="fade d3">
+        <li><strong>Reviews</strong> — ratings with averages, genre breakdowns, and filtering.</li>
+        <li><strong>News</strong> — latest releases and industry updates.</li>
+        <li><strong>Social</strong> — profiles, favourites, followers, and rated items.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/rechord-home.png" alt="ReChord home page">
+      <figcaption class="mono">Home</figcaption></figure>
+    <figure><img src="../images/rechord.reviews.png" alt="ReChord reviews page">
+      <figcaption class="mono">Reviews</figcaption></figure>
+    <figure><img src="../images/rechord-news.png" alt="ReChord news page">
+      <figcaption class="mono">News</figcaption></figure>
+    <figure><img src="../images/rechord-profile.png" alt="ReChord profile page">
+      <figcaption class="mono">Profile</figcaption></figure>
+  </div>
+</article>
+
+<!-- ============ 05 VIBEVAULT ============ -->
+<article class="case" id="vibevault" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">05</span>
+    <div>
+      <span class="mask"><h2>VibeVault</h2></span>
+      <p class="lede fade d1">
+        A music and playlist database in SQLite, built as an exercise in getting the schema
+        right before writing a single query. Normalised relational model, enforced integrity,
+        and indexes and views tuned for the lookups that actually happen.
+      </p>
+      <div class="stack fade d2">
+        <span>SQLite</span><span>Normalisation</span><span>Indexes &amp; views</span>
+      </div>
+      <ul class="fade d3">
+        <li>Artists, albums, songs, users, and playlists as first-class entities.</li>
+        <li>Playlist creation, song insertion, and content retrieval.</li>
+        <li>Integrity via primary, foreign, composite keys and check constraints.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/VibeVault-ER.png" alt="VibeVault entity relationship diagram">
+      <figcaption class="mono">Entity relationship diagram</figcaption></figure>
+    <figure><img src="../images/VibeVault-queries.png" alt="VibeVault typical queries">
+      <figcaption class="mono">Typical queries</figcaption></figure>
+  </div>
+</article>
+
+<!-- ============ 06 BYOW ============ -->
+<article class="case" id="byow" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">06</span>
+    <div>
+      <span class="mask"><h2>Build Your Own World</h2></span>
+      <p class="lede fade d1">
+        A 2D tile-based world generated procedurally from a seed. Players explore, collect
+        coins, and choose between a door into a mini-game and a yellow door out. Every seed
+        produces a distinct environment with randomised coin placement — and progress can be
+        saved and reloaded mid-run.
+      </p>
+      <div class="stack fade d2">
+        <span>Java</span><span>Procedural generation</span><span>Serialisation</span>
+      </div>
+    </div>
+  </div>
+  <div class="shots single fade d3">
+    <figure><img src="../images/BYOW.png" alt="Build Your Own World generated map">
+      <figcaption class="mono">A generated world</figcaption></figure>
+  </div>
+  <!-- <div class="shots fade d3">
+    <figure><img src="../images/code-1.png" alt="Save and load implementation">
+      <figcaption class="mono">Save and load</figcaption></figure>
+    <figure><img src="../images/code-2.png" alt="Game loop implementation">
+      <figcaption class="mono">The game loop</figcaption></figure>
+  </div> -->
+</article>
+
+<!-- ============ 07 NGORDNET ============ -->
+<article class="case" id="ngordnet" data-reveal>
+  <div class="case-head">
+    <span class="mono fade">07</span>
+    <div>
+      <span class="mask"><h2>NGordNet</h2></span>
+      <p class="lede fade d1">
+        A tool for tracing how the volume of published English writing shifts over time.
+        Words are grouped into synsets and linked semantically — including the is-a
+        relationship that ties a hyponym to its broader hypernym — so a query about one
+        word can pull in everything beneath it.
+      </p>
+      <div class="stack fade d2">
+        <span>Java</span><span>Graph structures</span><span>Corpus analysis</span>
+      </div>
+    </div>
+  </div>
+  <div class="shots fade d3">
+    <figure><img src="../images/Ngordnet-1.png" alt="NGordNet output">
+      <figcaption class="mono">Word frequency over time</figcaption></figure>
+    <figure><img src="../images/Ngordnet-2.png" alt="NGordNet output">
+      <figcaption class="mono">Hyponym expansion</figcaption></figure>
+  </div>
+  <!-- <div class="shots fade d3">
+    <figure><img src="../images/code-3.png" alt="Graph data structure">
+      <figcaption class="mono">Graph data structure</figcaption></figure>
+    <figure><img src="../images/code-4.png" alt="WordNet relationships">
+      <figcaption class="mono">Word relationships</figcaption></figure>
+  </div> -->
+</article>
+
+<section data-reveal>
+  <span class="mono eyebrow fade">Next</span>
+  <a class="mail fade d1" href="../#contact">Get in touch →</a>
+</section>
+
+<footer class="mono">
+  <span>© 2026 Gregory Adiprawira</span>
+  <span>Jakarta, Indonesia</span>
+</footer>
+
+<script src="../main.js"></script>
+</body>
+</html>

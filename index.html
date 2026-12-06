@@ -1,48 +1,250 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"> <!-- set encoding to UTF-8 to support a wide range of characters. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adjust layout based on device's screen size-->
-    <meta name="description" content="Home page of Gregory Adiprawira's portfolio.">
-    <title>Home | Gregory Adiprawira</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> <!-- Links to font awesome stylesheet for social icons and theme button icon-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gregory Adiprawira — data and full-stack engineer. Computer Science, UC Berkeley.">
+<title>Gregory Adiprawira — Data &amp; Full-Stack Engineer</title>
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <!-- Navigation Bar on top of the Page -->
-    <div class="navbar">
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="resume.html">Resume</a>
-        <a href="projects.html">Projects</a>
-        <a href="certificates.html">Certifications</a>
-        <a href="contact.html">Contact Me</a>
-        
-        <!-- Toggle Button -->
-        <button class="theme-toggle" data-theme-toggle aria-label="Change to light theme">
-            <i class="fas fa-sun sun-icon"></i>
-            <i class="fas fa-moon moon-icon"></i>
-        </button>
+
+<header>
+  <a class="name" href="#top">Gregory Adiprawira</a>
+  <nav>
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a class="keep" href="#contact">Contact</a>
+    <button class="theme-toggle" data-theme-toggle aria-label="Switch theme">Dark</button>
+  </nav>
+</header>
+
+<!-- ============ HERO ============ -->
+<div class="hero in" id="top">
+    <div class="stage" id="stage" aria-hidden="true"></div>
+
+  <div class="hero-type">
+    <span class="mask"><h1>Turns messy</h1></span>
+    <span class="mask"><h1><em>data</em> into</h1></span>
+    <span class="mask"><h1>things people <em>understand</em>.</h1></span>
+  </div>
+
+  <div class="hero-foot fade d2">
+    <p>Computer Science, UC Berkeley ’25. Data engineering, analytics, and full-stack
+       work — from an 87-million-row churn model to recipe search that actually returns
+       something you want to cook.</p>
+    <span class="mono" id="clock">Jakarta</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" data-reveal>
+  <span class="mono eyebrow fade">About</span>
+  <div class="about-grid">
+    <div>
+      <p class="big mask"><span>The interesting part</span></p>
+      <p class="big mask"><span>is never the model.</span></p>
+      <p class="big mask"><span>It’s the data.</span></p>
+
+      <p class="note fade d3">
+        I’m Gregory — a Computer Science graduate from UC Berkeley, based in Jakarta.
+        Most of my work sits between raw data and the people who need to act on it:
+        cleaning it, joining it, and putting it somewhere a decision can be made.
+      </p>
+      <p class="note fade d3">
+        Two internships taught me the same lesson twice. At Protelindo I spent far
+        longer reconciling customer timelines than training the classifier that
+        predicted churn. At Maybank the insight wasn’t in the survey scores — it was
+        that low-end phones were quietly failing a large share of users. The analysis
+        is easy. Asking the right question of the data is the job.
+      </p>
+
+      <div class="skills fade d4">
+        <span>Python</span><span>pandas</span><span>SQL</span><span>Java</span>
+        <span>C++</span><span>Go</span><span>TypeScript</span><span>React</span>
+        <span>Node · Express</span><span>MongoDB</span><span>Firebase</span><span>SQLite</span>
+      </div>
     </div>
 
-    <div id="home" class="background-image">
-        <h1 id="large-title">Gregory Adiprawira</h1>
-        <h2 id="sub-title">Computer Science @ UC Berkeley</h2>
-        <h3 id="contact-info">Email: gregadiprawira@gmail.com | Phone: +62-81224075075</h3>
+    <div class="portrait fade d2">
+      <img src="./images/visa-photo.png" alt="Gregory Adiprawira">
+    </div>
+  </div>
+</section>
 
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/gregoryadi/" target="_blank" class="social-icon">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
-            <a href="https://www.instagram.com/gregoryadii/" target="_blank" class="social-icon">
-                <i class="fab fa-instagram"></i>
-            </a>
-            <a href="https://github.com/gregadi" target="_blank" class="social-icon">
-                <i class="fab fa-github"></i>
-            </a>
-        </div>
+<!-- ============ WORK ============ -->
+<section id="work" data-reveal>
+  <span class="mono eyebrow fade">Selected work</span>
+  <div class="index">
+      <a class="row fade" href="work/#maru" data-art="maru">
+      <span class="mono">01</span>
+      <span class="title">Maru Dashboard</span>
+      <span class="mono meta">Monorepo · Next.js · Prisma · PM2</span>
+    </a>
+      <a class="row fade" href="work/#bhumidana" data-art="bhumidana">
+      <span class="mono">02</span>
+      <span class="title">Bhumidana Website</span>
+      <span class="mono meta">HTML · CSS · JavaScript · PHP</span>
+    </a>
+    <a class="row fade" href="work/#dishcovery" data-art="dishcovery">
+      <span class="mono">03</span>
+      <span class="title">Dishcovery</span>
+      <span class="mono meta">React · Express · MongoDB</span>
+    </a>
+    <a class="row fade d1" href="work/#rechord" data-art="rechord">
+      <span class="mono">04</span>
+      <span class="title">ReChord</span>
+      <span class="mono meta">React · Firebase · Spotify API</span>
+    </a>
+    <a class="row fade d2" href="work/#vibevault" data-art="vibevault">
+      <span class="mono">05</span>
+      <span class="title">VibeVault</span>
+      <span class="mono meta">SQLite · Schema design</span>
+    </a>
+    <a class="row fade d3" href="work/#byow" data-art="byow">
+      <span class="mono">06</span>
+      <span class="title">Build Your Own World</span>
+      <span class="mono meta">Java · Procedural generation</span>
+    </a>
+    <a class="row fade d4" href="work/#ngordnet" data-art="ngordnet">
+      <span class="mono">07</span>
+      <span class="title">NGordNet</span>
+      <span class="mono meta">Java · Graphs · Corpus data</span>
+    </a>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" data-reveal>
+  <span class="mono eyebrow fade">Experience</span>
+
+  <div class="entry fade">
+    <span class="mono">Jun — Aug 2024<br>Jakarta, ID</span>
+    <div>
+      <h3>Data Engineering, Analytics &amp; Machine Learning Intern</h3>
+      <p class="org">PT Profesional Telekomunikasi Indonesia (Protelindo)</p>
+      <p class="desc">
+        Built a churn prediction model for the IT division across a dataset of more than
+        87 million records. Most of the work was upstream of the model: cleaning, joining,
+        and filtering in pandas, then reconstructing customer timelines from onboarding
+        through every status change — in progress, on hold, completed, cancelled. The
+        features that came out of those timelines drove a classifier that reached 82%
+        accuracy, and gave the retention team something specific to act on.
+      </p>
+    </div>
+  </div>
+
+  <div class="entry fade d1">
+    <span class="mono">Jul — Aug 2022<br>Bandung, ID</span>
+    <div>
+      <h3>Data Engineering &amp; Analytics Intern</h3>
+      <p class="org">Maybank Indonesia</p>
+      <p class="desc">
+        Joined the IT and business analysis team to investigate dissatisfaction with the
+        mobile banking app. Designed and ran a user survey, then cleaned and analysed the
+        responses — which pointed at a hardware problem rather than a design one: the app
+        was struggling on the low-end phones most customers actually carry. I proposed a
+        lite build stripped to balances, transfers, and payment requests.
+      </p>
+    </div>
+  </div>
+
+  <div class="edu-list fade d2">
+    <div>
+      <span class="mono">2015 — 2021</span>
+      <h4>Bina Bangsa School Bandung</h4>
+      <p>A-Levels — 4A* &amp; 1A</p>
+    </div>
+    <div>
+      <span class="mono">2021 — 2023</span>
+      <h4>Diablo Valley College</h4>
+      <p>Computer Science &amp; Mathematics</p>
+    </div>
+    <div>
+      <span class="mono">2023 — 2025</span>
+      <h4>University of California, Berkeley</h4>
+      <p>B.A. Computer Science</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications" data-reveal>
+  <span class="mono eyebrow fade">Certifications</span>
+
+  <a class="cert fade" href="./files/sql_cs50.pdf" target="_blank" rel="noopener">
+    <h3>CS50 SQL — Introduction to Databases with SQL</h3>
+    <span class="mono">Harvard · 2025 →</span>
+  </a>
+  <a class="cert fade d1" href="./files/etl.pdf" target="_blank" rel="noopener">
+    <h3>Building ETL and Data Pipelines with Bash, Airflow and Kafka</h3>
+    <span class="mono">IBM · 2025 →</span>
+  </a>
+
+  <p class="note fade d2">
+    Full history, coursework, and references are in the résumé —
+    <a href="./files/resume-file.pdf" target="_blank" rel="noopener"><strong>download the PDF</strong></a>.
+  </p>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" data-reveal>
+  <span class="mono eyebrow fade">Get in touch</span>
+  <a class="mail fade" href="mailto:gregadiprawira@gmail.com">gregadiprawira@gmail.com</a>
+
+  <div class="contact-grid">
+    <div class="fade d1">
+      <p class="note" style="margin-top:0">
+        I’m currently looking for roles in data engineering, analytics, and full-stack
+        development. If you think there’s a fit or if you would like to create a dashboard, send me an email.
+      </p>
+      <div class="links mono">
+        <a href="https://www.linkedin.com/in/gregoryadi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/gregadi" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/gregoryadii/" target="_blank" rel="noopener">Instagram</a>
+        <a href="./files/resume-file.pdf" target="_blank" rel="noopener">Résumé</a>
+      </div>
     </div>
 
-    <script src="toggle.js"></script>
+    <form class="fade d2" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="39d01ec0-1d7e-426f-a599-ca8fd4ca43ad">
+      <div class="pair">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+      </div>
+      <div class="pair">
+        <input type="tel" name="phone" placeholder="Phone (optional)">
+        <select name="subject">
+          <option value="" disabled selected>What’s this about?</option>
+          <option>Full-time Role</option>
+          <option>Internship</option>
+          <option>Dashboard Project</option>
+          <option>Just wanted to connect</option>
+        </select>
+      </div>
+      <textarea name="message" placeholder="Tell me a bit about it…" required></textarea>
+      <button type="submit">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="mono">
+  <span>© 2026 Gregory Adiprawira</span>
+  <span>Jakarta, Indonesia</span>
+</footer>
+
+<!-- cursor-following preview -->
+<div class="peek" id="peek" aria-hidden="true">
+  <img data-art="maru"       src="./images/maru_1.jpg" alt="">
+  <img data-art="bhumidana"  src="./images/bhumidana_1.jpg" alt="">
+  <img data-art="dishcovery" src="./images/Dishcovery-search.png" alt="">
+  <img data-art="rechord"    src="./images/rechord-home.png" alt="">
+  <img data-art="vibevault"  src="./images/VibeVault-ER.png" alt="">
+  <img data-art="byow"       src="./images/BYOW.png" alt="">
+  <img data-art="ngordnet"   src="./images/Ngordnet-2.png" alt="">
+</div>
+
+<script src="./main.js"></script>
 </body>
 </html>
